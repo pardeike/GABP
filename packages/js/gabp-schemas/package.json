@@ -26,7 +26,7 @@
     "rpc"
   ],
   "author": "GABP Contributors",
-  "license": "Apache-2.0",
+  "license": "MIT",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/pardeike/GABP.git",

@@ -29,7 +29,7 @@ The repository is structured to provide developers with:
 README.md
 LICENSES/
   SPEC-LICENSE.txt        # CC BY 4.0
-  CODE-LICENSE.txt        # Apache 2.0
+  CODE-LICENSE.txt        # MIT
 CODE_OF_CONDUCT.md
 CONTRIBUTING.md
 CHANGELOG.md
@@ -98,7 +98,7 @@ The README should clearly communicate:
 This mirrors the approach used by OpenAPI, AsyncAPI, and other major specifications:
 
 - **Specification documents** (text/spec): CC BY 4.0
-- **Schemas, examples, and helper code**: Apache 2.0
+- **Schemas, examples, and helper code**: MIT
 
 ## Core Specification Structure
 

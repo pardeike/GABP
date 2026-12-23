@@ -192,7 +192,7 @@ See [VERSIONING.md](VERSIONING.md) for details on how GABP versions are managed.
 ## License
 
 - **Specification documents** (in `SPEC/`) are licensed under [CC BY 4.0](LICENSES/SPEC-LICENSE.txt)
-- **Code, schemas, and examples** are licensed under [Apache 2.0](LICENSES/CODE-LICENSE.txt)
+- **Code, schemas, and examples** are licensed under [MIT](LICENSES/CODE-LICENSE.txt)
 
 ## Changelog
 

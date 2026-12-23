@@ -9,6 +9,11 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 
 ## Unreleased
 
+### Changed
+
+- Code, schemas, and examples are now consistently licensed under MIT, as the repository license already stated. The npm
+  and NuGet packages carry the MIT license from their next release.
+
 ## 1.1.0 - 2026-03-21
 
 ### Added
